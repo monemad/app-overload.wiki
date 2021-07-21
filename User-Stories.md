@@ -12,7 +12,7 @@
 - As a registered and unauthorized user, I want to be able to log in to the website via a log-in form.
 When I'm on the `/login` page:
   - I would like to be able to enter my email and password on a clearly laid out form.
-  - I would like the website to log me in upon successful completion of the lob-up form.
+  - I would like the website to log me in upon successful completion of the log-in form.
     - So that I can seamlessly access the site's functionality
   - When I enter invalid data on the log-up form:
     - I would like the website to inform me of the validations I failed to pass, and repopulate the form with my valid entries (except my password).
@@ -48,12 +48,23 @@ While on any page of the site:
   - As a logged in or logged out user, i would like to be able to view a specific question
     - When i'm on the `/question/:id` page
       - As a logged in user i would like to be able to post an answer to the question
-        - So that
+        - Enter an answer into an answer form on the bottom of the page
       - As a logged in user i would like to be able to upvote/downvote the question, answers, and comments
+        - Click on the upvote or downvote buttons that appear next to the questions, answers, and comments
       - As a logged in user i would like to be able to comment on the question
+        - Enter a comment in to a comment form below the comment and hit a submit button
       - As a logged in user i would like to be able to comment on an answer to the question
+        - Enter a comment in to a comment form below the comment and hit a submit button
 
 ### Delete Question
-  - As a logged in user, i would like to be able to delete a question
+  - As a logged in user, i would like to be able to delete a question that i have asked
+    - Submit a delete request to the `/question/:id` where the question was asked by the same user that is currently logged in
+
+### Delete Anser
+  - As a logged in user, i would like to be able to delete an answer that i have submitted
+    - Submit a delete request to the `/answer/:id` where the answer was asked by the same user that is currently logged in
+
+### Delete Comments
+  - As a logged in user, i would like to be able to delete a comment that i have posted
 
 * refers to bonus features
