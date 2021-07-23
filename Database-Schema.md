@@ -1,7 +1,7 @@
 
-| column name| data type| details |
-| ----------- | ----------- |
-| id| integer| not null, primary key |
+| column name | data type | details |
+| ----------- | --------- | --------|  
+| id | integer| not null, primary key |
 | firstName| varchar| not null |
 | lastName | varchar| not null |
 |username| varchar| not null|
