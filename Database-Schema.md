@@ -1,4 +1,5 @@
 
+# Users
 | column name | data type | details |
 | ----------- | --------- | --------|  
 | id | integer| not null, primary key |
@@ -8,11 +9,83 @@
 |password|varchar|not null|
 |reputation| integer| not null|
 |avatar_url| varchar|not null|
-|email| varchar| not null ,indexed, unique|
+|email| varchar| not null , unique|
 
 
-| Example | Table | 4 | columns|
-| ------- | ----- | - | ------ |
-| d | d | d | d |
-|spacing|doesn't|matter|at all|
-|       this |                also           | works              | :)|
+
+# Questions
+| column name | data type | details |
+| ----------- | --------- | --------|  
+| id | integer| not null, primary key |
+| title| varchar| not null |
+| content | text| not null |
+|votes|integer| not null|
+|viewCount|integer|not null|
+|user_id| integer| not null|
+
+- `user_id` *references* `Users`
+
+## questionComments
+| column name | data type | details |
+| ----------- | --------- | --------|  
+| id | integer| not null, primary key |
+| content | text| not null |
+|votes|integer| not null|
+|question_id|integer|not null|
+|user_id| integer| not null|
+
+- `question_id` *references* `Questions` table
+- `user_id` *references* `Users` table
+
+# Answers
+| column name | data type | details |
+| ----------- | --------- | --------|  
+| id | integer| not null, primary key |
+| content | text| not null |
+|votes|integer| not null|
+|question_id|integer|not null|
+|user_id| integer| not null|
+
+- `question_id` *references* `Questions` table
+- `user_id` *references* `Users` table
+
+## answerComments
+| column name | data type | details |
+| ----------- | --------- | --------|  
+| id | integer| not null, primary key |
+| content | text| not null |
+|votes|integer| not null|
+|answer_id|integer|not null|
+|user_id| integer| not null|
+
+- `answer_id` *references* `Answers` table
+- `user_id` *references* `Users` table
+
+# Tags*
+| column name | data type | details |
+| ----------- | --------- | --------|  
+| id | integer| not null, primary key |
+| name | varchar| not null |
+|description|text| not null|
+|numQuestions|integer|not null|
+|numFollowers| integer| not null|
+
+## tagUsers*
+| column name | data type | details |
+| ----------- | --------- | --------|  
+| id | integer| not null, primary key |
+| user_id| integer| not null |
+|tag_id|integer| not null|
+
+- `user_id` *references* `Users` table
+- `tag_id` *references* `Tags` table
+
+## tagQuestions*
+| column name | data type | details |
+| ----------- | --------- | --------|  
+| id | integer| not null, primary key |
+| question_id| integer| not null |
+|tag_id|integer| not null|
+
+- `question_id` *references* `Questions` table
+- `tag_id` *references* `Tags` table
