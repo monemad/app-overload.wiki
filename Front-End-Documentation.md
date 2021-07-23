@@ -20,12 +20,10 @@ GET `/questions`
 
 GET `/questions/:id`
 - Navigates user to a specific question page with associated answers and comments
+- Redirected to this page upon submission of a question
 
 GET `/questions/new`
 - Navigates user to a page with a form to ask a question
-
-POST `/questions/new`
-- Navigates user to the new question's page (`/questions/:id`) after successfully posting a question
 
 ## Tags
 GET `/tags`
