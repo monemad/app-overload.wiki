@@ -32,16 +32,16 @@ While on any page of the site:
 ### Create Question
   - As a logged in user, i would like to be able to post new Questions
      - When i'm on the `/new-question` page:
-        - I would like to be directed to a for
+        - I would like to be presented with a "New Questions" form
           - Were i can input the question, clarifying details or select tags* which pertain to the question (add new tags)*
 ### Viewing Questions
   - As a logged in or logged out user, i would like to be able to view a selection of the most popular questions
     - When i'm on the `/` (home) page
       - I can view the ten questions with the highest votes
-        - So that i can click on a question and read the answers and comments on that question
+        - So that i can click on a the most popular questions and read the answers and comments on that question
     - When i'm on the `/questions` page
       - I can view the ten most recent questions
-        - So that i can click on a question and read the answers and comments on that question
+        - So that i can click on the most recent questions and read the answers and comments on that question
     - I can search for a question by details or by tag*
       - I can view the ten most popular questions that match that search
         - So that i can click on a question and read the answers and comments on that question
