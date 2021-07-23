@@ -31,7 +31,7 @@ While on any page of the site:
 ## Questions
 ### Create Question
   - As a logged in user, i would like to be able to post new Questions
-     - When i'm on the `/new-question` page:
+     - When i'm on the `/questions/new` page:
         - I would like to be presented with a "New Questions" form
           - Were i can input the question, clarifying details or select tags* which pertain to the question (add new tags)*
 ### Viewing Questions
