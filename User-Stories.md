@@ -68,52 +68,64 @@ While on any page of the site:
 
 ### Create Answers
   - As a logged in user, i would like to be able to create an answer to a question that has been asked.
-    - Submit an answer post to the `/question/:id/answers`
-      - So that other users can see my response to the question
+    - When i'm on the `/question/:id` page
+      - Submit a new answer to that question
+        - So that other users can see my response to the question
 ### View Answers
   - As a logged in user, i would like to be able to view answers to a question that has been asked.
-    - View answer posts to the `/question/:id` along with upvotes and downvotes and comments
-      - So that I can find the top answers to questions
+    - When i'm on the `/question/:id/answers` page
+      - I can view answer posts along with upvotes and downvotes and comments
+        - So that I can find the top answers to questions
 ### Update Answers
   - As a logged in user, i would like to be able to edit answers that i have submitted to questions
-    - Modify answers when i'm on the `/question/:id/answers` page
-      - So that I can update previous answers with new information
+    - When i'm on the `/question/:id/answers` page
+      - Modify answers when that I have submitted
+        - So that I can update previous answers with new information
 
 ### Delete Answer
   - As a logged in user, i would like to be able to delete an answer that i have submitted
-    - Submit a delete request to the `/answer/:id` where the answer was asked by the same user that is currently logged in.
-      - So that I can get rid of answers which I have submitted that I no longer want posted.
+    - When i'm on the `/answers/:id` page of an answer that I have submitted
+      - Delete an answer that I have given
+        - So that I can get rid of answers that I no longer want posted.
 
 ## Comments
 ### Create Comments
   - As a logged in user, i would like to be able to create comments that are associated to questions
-    - Submit a post request to `/questions/:id/comments`
-      - So that I can comment for clarification or give my opinion on a question
+    - When I am on the `/questions/:id` page
+      - I can comment on the question
+        - So that I can ask for clarification or give my opinion on a question
   - As a logged in user, i would like to be able to create comments that are associated to answers
-    - Submit a post request to `/answers/:id/comments`
-      - So that I can comment for clarification or give my opinion on an answer
+    - When I am on the `/answers/:id`
+      - I can comment on the answer
+        - So that I can ask for clarification or give my opinion on an answer
 
 ### View Comments
   - As a logged in or demo user, i would like to be able to view comments that are associate to questions
-    - View all comments that have been posted to `/question/:id/comments`
-      - So that I can see what everybody else is saying about a particular question
+    - When I am on the `/question/:id` page
+      - I can view all the comments that are on a question
+        - So that I can see what everybody else is saying about a particular question
   - As a logged in or demo user, i would like to be able to view comments that are associate to answers
-    - View all comments that have been posted to `/answers/:id/comments`
-      - So that I can see what everybody else is saying about a particular answer
+    - When I am on the `/question/:id` page
+      - I can view all the comments that are on an answer
+        - So that I can see what everybody else is saying about a particular answer
 ### Update Comments
   - As a logged in user, i would like to be able to update comments that I have made to questions
-    - Edit the content of comments that i have made at `/questions/:id/comments`
-      - So that I can revise comments on questions which I feel need to be changed.
+    - When I am on the `/question/:id` page
+      - I can edit comments that I have made
+        - So that I can clarify or modify comments that I have made on a question
   - As a logged in user, i would like to be able to update comments that I have made to answers
-    - Edit the content of comments that i have made at `/answers/:id/comments`
-      - So that I can revise comments on answers which I feel need to be changed.
+    - When I am on the `/question/:id` page
+      - I can edit comments that I have made
+        - So that I can clarify or modify comments that I have made on an answer
 ### Delete Comments
   - As a logged in user, i would like to be able to delete a questions comment that I have posted
-    - Delete a comment that i have made at `/questions/:id/comments`
-      - So that I can remove comments on questions that I feel are no longer applicable
+    - When I am on the `/question/:id` page
+      - Delete a comment that i have made at `/questions/:id/comments`
+        - So that I can remove comments on questions that I feel are no longer applicable
   - As a logged in user, i would like to be able to delete an answers comment that I have posted
-    - Delete a comment that i have made at `/answers/:id/comments`
-      - So that I can remove comments on answers that I feel are no longer applicable
+    - When I am on the `/question/:id` page
+      - Delete a comment that i have made at `/answers/:id/comments`
+        - So that I can remove comments on answers that I feel are no longer applicable
 
 ## Tags
 ### Create Tags
