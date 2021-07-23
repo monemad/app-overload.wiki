@@ -60,11 +60,17 @@ While on any page of the site:
   - As a logged in user, i would like to be able to delete a question that i have asked
     - Submit a delete request to the `/question/:id` where the question was asked by the same user that is currently logged in
 
+## Answers
+
 ### Delete Anser
   - As a logged in user, i would like to be able to delete an answer that i have submitted
     - Submit a delete request to the `/answer/:id` where the answer was asked by the same user that is currently logged in
 
+## Comments
+
 ### Delete Comments
   - As a logged in user, i would like to be able to delete a comment that i have posted
+
+## Tags
 
 * refers to bonus features
