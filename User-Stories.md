@@ -62,15 +62,25 @@ While on any page of the site:
 
 ## Answers
 
-### Delete Anser
+### Create Answers
+### View Answers
+### Update Answers
+
+### Delete Answer
   - As a logged in user, i would like to be able to delete an answer that i have submitted
     - Submit a delete request to the `/answer/:id` where the answer was asked by the same user that is currently logged in
 
 ## Comments
-
+### Create Comments
+### View Comments
+### Update Comments
 ### Delete Comments
   - As a logged in user, i would like to be able to delete a comment that i have posted
 
 ## Tags
+### Create Tags
+### View Tags
+### Update Tags
+### Delete Tags
 
 * refers to bonus features
