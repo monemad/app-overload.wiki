@@ -55,7 +55,11 @@ While on any page of the site:
         - Enter a comment in to a comment form below the comment and hit a submit button
       - As a logged in user i would like to be able to comment on an answer to the question
         - Enter a comment in to a comment form below the comment and hit a submit button
-
+### Update Question
+  - As a logged in user, i would like to be able to update a question that i have asked
+    - When i'm on on the `/question/:id` page
+      - I can click on "Edit" to make permanent change to the question that I have posted
+        - So that I can fix any errors that I made in the original question.
 ### Delete Question
   - As a logged in user, i would like to be able to delete a question that i have asked
     - Submit a delete request to the `/question/:id` where the question was asked by the same user that is currently logged in
@@ -113,9 +117,27 @@ While on any page of the site:
 
 ## Tags
 ### Create Tags
-  - As a logged in user, i would like to be able to create 
+  - As a logged in user, i would like to be able to create tags for categories of questions
+    - When i'm on the `/tags` page
+      - I can click "Create" to make a new tag and give it a description
+        - So that future questions can be found by my tag.
+    - When i'm on the `/new-question` page
+      - I can create new tags that apply to my question
+        - So that anybody can find my question by the tag later
 ### View Tags
+  - As a logged in or logged out user, i would like to be able to view all the tags
+    - When i'm on the `/tags` page
+      - I can click on a tag and see all the questions that pertain to that tag
+        - So that I can find questions on topics that I am interested in
 ### Update Tags
+  - As a logged in user, i would like to be able to update tags that I have created
+    - When i'm on the `/tags/:id` page
+      - I can click on a tag and edit it's properties
+        - So that I can make it more descriptive towards what I had originally intended.
 ### Delete Tags
+  - As a logged in user, i would like to be able to delete tags that I have created
+    - When i'm on the `/tags/:id` page
+      - I can click on a tag and delete it
+        - So that I can remove tags which have not gotten any use, or which I am no longer interested in
 
 * refers to bonus features
