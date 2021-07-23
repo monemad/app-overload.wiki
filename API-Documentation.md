@@ -1,5 +1,11 @@
 ## Creating
 
+POST `/signup`
+- Submit the user registration form to create a new user
+
+POST `/login`
+- Submit the user login form to log in and create a session
+
 POST `/questions/:id/answers`
 - Submit an answer to a specific question which will dynamically be added to the answers list
 
