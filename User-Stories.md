@@ -121,7 +121,7 @@ While on any page of the site:
     - When i'm on the `/tags` page
       - I can click "Create" to make a new tag and give it a description
         - So that future questions can be found by my tag.
-    - When i'm on the `/new-question` page
+    - When i'm on the `/questions/new` page
       - I can create new tags that apply to my question
         - So that anybody can find my question by the tag later
 ### View Tags
