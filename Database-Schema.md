@@ -9,3 +9,10 @@
 |reputation| integer| not null|
 |avatar_url| varchar|not null|
 |email| varchar| not null ,indexed, unique|
+
+
+| Example | Table | 4 | columns|
+| ------- | ----- | - | ------ |
+| d | d | d | d |
+|spacing|doesn't|matter|at all|
+|       this |                also           | works              | :)|
