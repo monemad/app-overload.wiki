@@ -11,7 +11,8 @@
 |reputation| integer| not null|
 |avatar_url| varchar|not null|
 |email| varchar| not null , unique|
-
+|created_at | datetime | not null|
+|updated-at | datetime | not null|
 
 
 # Questions
@@ -23,6 +24,8 @@
 |votes|integer| not null|
 |viewCount|integer|not null|
 |user_id| integer| not null|
+|created_at | datetime | not null|
+|updated-at | datetime | not null|
 
 - `user_id` *references* `Users`
 
@@ -46,6 +49,8 @@
 |votes|integer| not null|
 |question_id|integer|not null|
 |user_id| integer| not null|
+|created_at | datetime | not null|
+|updated-at | datetime | not null|
 
 - `question_id` *references* `Questions` table
 - `user_id` *references* `Users` table
