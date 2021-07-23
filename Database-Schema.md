@@ -1,6 +1,6 @@
 | #Users|
-| ----------- | ----------- |
 | column name| data type| details |
+| ----------- | ----------- |
 | id| integer| not null, primary key |
 | firstName| varchar| not null |
 | lastName | varchar| not null |
