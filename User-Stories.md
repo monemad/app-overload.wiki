@@ -76,7 +76,7 @@ While on any page of the site:
       - So that I can find the top answers to questions
 ### Update Answers
   - As a logged in user, i would like to be able to edit answers that i have submitted to questions
-    - Modify answers when i'm on the `/question/:id/answers` page or the `/user/:id` page
+    - Modify answers when i'm on the `/question/:id/answers` page
       - So that I can update previous answers with new information
 
 ### Delete Answer
