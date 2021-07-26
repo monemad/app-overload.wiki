@@ -1,5 +1,5 @@
 ## Creating
-POST `/signup`
+POST `/users/signup`
 > Submit the user registration form to create a new user
 
 POST `/login`
