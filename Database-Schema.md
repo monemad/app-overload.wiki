@@ -21,7 +21,7 @@
 | ----------- | --------- | --------|  
 | id | integer| not null, primary key |
 | title| varchar| not null |
-| content | text| not null |
+| details | text| not null |
 |votes|integer| not null|
 |viewCount|integer|not null|
 |user_id| integer| not null|
@@ -34,7 +34,7 @@
 | column name | data type | details |
 | ----------- | --------- | --------|  
 | id | integer| not null, primary key |
-| content | text| not null |
+| comment | text| not null |
 |votes|integer| not null|
 |question_id|integer|not null|
 |user_id| integer| not null|
@@ -46,7 +46,7 @@
 | column name | data type | details |
 | ----------- | --------- | --------|  
 | id | integer| not null, primary key |
-| content | text| not null |
+| answer | text| not null |
 |votes|integer| not null|
 |question_id|integer|not null|
 |user_id| integer| not null|
@@ -60,7 +60,7 @@
 | column name | data type | details |
 | ----------- | --------- | --------|  
 | id | integer| not null, primary key |
-| content | text| not null |
+| comment | text| not null |
 |votes|integer| not null|
 |answer_id|integer|not null|
 |user_id| integer| not null|
