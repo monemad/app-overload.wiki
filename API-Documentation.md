@@ -1,8 +1,9 @@
 ## Creating
+
 POST `/users/signup`
 > Submit the user registration form to create a new user
 
-POST `/login`
+POST `/users/login`
 > Submit the user login form to log in and create a session
 
 POST `/questions/:id/answers`
@@ -13,6 +14,16 @@ POST `/questions/:id/comments`
 
 POST `answers/:id/comments`
 > Submit an comment to a specific answer which will dynamically be added to the comments list
+
+## Reading
+GET `/questions/:id/answers`
+> Returns a json of all answers associated with that question
+
+GET `/questions/:id/comments`
+> Returns a json of all comments associated with that question
+
+GET `/answers/:id/comments`
+> Returns a json of all comments associated with that answer
 
 ## Updating
 
